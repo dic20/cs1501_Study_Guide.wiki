@@ -2,6 +2,7 @@ Welcome to the cs1501_Study_Guide wiki!
 
 
 Heaps:
+
 	-complete binary search tree
 	-left and right children have no relation to each other, just need parent to have higher priority than children
 	-easily represent bst as array:
